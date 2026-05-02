@@ -6,7 +6,7 @@ This repository contains public docs, FAQ, and changelog for ZERØ. The extensio
 
 ## Install
 
-Get ZERØ from the [Chrome Web Store](https://chromewebstore.google.com/) (link to be updated).
+Get ZERØ from the [Chrome Web Store](https://chromewebstore.google.com/detail/bjmenjedgdajikfkkgojkfbmnednkphg).
 
 ## Use
 
